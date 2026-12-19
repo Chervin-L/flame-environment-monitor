@@ -10,31 +10,31 @@ This project combines Arduino Uno firmware with serial data acquisition, live pl
 
 The prototype, sensors, alarm outputs, and camera mount.
 
-https://github.com/user-attachments/assets/bc08e81c-4287-4837-857f-0b43ffe3332a
+https://github.com/user-attachments/assets/1bbd8c4b-9247-42dc-b742-514b3d1877cb
 
 ### Firmware walkthrough
 
 The Uno Monitor sketch, pin assignments, and alarm logic.
 
-https://github.com/user-attachments/assets/0c0941f7-d975-4ed2-b03a-e01ffe32682f
+https://github.com/user-attachments/assets/4795d787-06b6-4f82-a9b6-1c679f90d865
 
 ### Starting the dashboard
 
 How to start the Flask dashboard and connect the camera stream.
 
-https://github.com/user-attachments/assets/13cdca32-d67f-451b-a695-28218b7847d2
+https://github.com/user-attachments/assets/c36074d6-a0df-47f5-82d5-eb19ded0cd09
 
 ### Hardware result
 
 Flame detection, the local alarm light, and camera pan/tilt.
 
-https://github.com/user-attachments/assets/2e03fc9f-d49c-4940-b79d-df35017e4c43
+https://github.com/user-attachments/assets/97f38c68-38cc-4171-8f24-90405d02ad55
 
 ### Web dashboard result
 
 Live flame status, alarm events, servo targets, and climate plots.
 
-https://github.com/user-attachments/assets/ef1aa28b-b5c4-4ea0-9625-f1ea45f38750
+https://github.com/user-attachments/assets/2ef86029-af25-49e5-8242-42eb188be20a
 
 ## Repository layout
 
