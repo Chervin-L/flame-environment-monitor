@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chervin Flame and Environmental Monitor</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font: 16px/1.5 system-ui, sans-serif;
+      color: #eaf0f5;
+      background: #101820;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 980px; margin: auto; padding: clamp(1.2rem, 4vw, 2.4rem); }
+    h1 { font-size: clamp(1.6rem, 4vw, 2.3rem); margin: 0 0 .6rem; }
+    h2 { font-size: 1.15rem; margin: 0 0 .45rem; }
+    p { margin: .45rem 0 0; }
+    .muted { color: #abbccb; }
+    .hero, .panel {
+      background: #182632;
+      border: 1px solid #344753;
+      border-radius: .7rem;
+      padding: 1rem 1.1rem;
+    }
+    .hero { margin-bottom: 1rem; }
+    .grid { display: grid; gap: 1rem; }
+    video {
+      display: block;
+      width: 100%;
+      max-height: 540px;
+      margin-top: .8rem;
+      background: #0b1218;
+      border-radius: .45rem;
+    }
+    a { color: #91d7f3; }
+    .links { display: flex; flex-wrap: wrap; gap: .8rem 1.2rem; margin-top: .9rem; }
+  </style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <h1>Chervin Flame and Environmental Monitor</h1>
+    <p class="muted">An Arduino Uno watches a flame sensor, temperature, and humidity, sounds a local alarm, and points an ESP32-CAM with two servos. A Flask dashboard shows live readings, plots, and the camera stream.</p>
+    <div class="links">
+      <a href="https://github.com/Chervin-L/flame-environment-monitor">GitHub repository</a>
+      <a href="https://github.com/Chervin-L/flame-environment-monitor#readme">Setup guide</a>
+    </div>
+  </section>
+
+  <div class="grid">
+    <section class="panel">
+      <h2>Hardware overview</h2>
+      <p class="muted">The prototype, sensors, alarm outputs, and camera mount.</p>
+      <video controls preload="metadata" src="media/hardware.mp4"></video>
+    </section>
+
+    <section class="panel">
+      <h2>Firmware walkthrough</h2>
+      <p class="muted">The Uno Monitor sketch, pin assignments, and alarm logic.</p>
+      <video controls preload="metadata" src="media/code.mp4"></video>
+    </section>
+
+    <section class="panel">
+      <h2>Starting the dashboard</h2>
+      <p class="muted">How to start the Flask dashboard and connect the camera stream.</p>
+      <video controls preload="metadata" src="media/apply.mp4"></video>
+    </section>
+
+    <section class="panel">
+      <h2>Hardware result</h2>
+      <p class="muted">Flame detection, the local alarm light, and camera pan/tilt.</p>
+      <video controls preload="metadata" src="media/result_hardware.mp4"></video>
+    </section>
+
+    <section class="panel">
+      <h2>Web dashboard result</h2>
+      <p class="muted">Live flame status, alarm events, servo targets, and climate plots.</p>
+      <video controls preload="metadata" src="media/result_web.mp4"></video>
+    </section>
+  </div>
+</main>
+</body>
+</html>

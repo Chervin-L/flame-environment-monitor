@@ -1,0 +1,69 @@
+1
+00:00:00,505 --> 00:00:04,114
+Let's open the Uno Monitor sketch
+in the Arduino editor.
+
+2
+00:00:05,555 --> 00:00:09,830
+This sketch turns a series of sensor
+readings into a fire alarm.
+
+3
+00:00:11,205 --> 00:00:15,256
+The highlighted lines assign a pin
+to each sensor and output.
+
+4
+00:00:16,305 --> 00:00:19,322
+The four buttons use
+digital pins two through five.
+
+5
+00:00:20,605 --> 00:00:23,448
+Both servo targets start at 90 degrees.
+
+6
+00:00:24,505 --> 00:00:28,048
+The display puts temperature
+on top and humidity below.
+
+7
+00:00:29,105 --> 00:00:33,182
+A missing reading appears as dashes,
+so it won't look like a zero.
+
+8
+00:00:34,555 --> 00:00:37,688
+The Uno checks the flame sensor
+every half second.
+
+9
+00:00:38,755 --> 00:00:42,075
+Five low readings in a row
+activate the alarm.
+
+10
+00:00:42,655 --> 00:00:46,407
+The Uno then reports the sensor
+and alarm states separately.
+
+11
+00:00:47,505 --> 00:00:52,252
+We limit each servo
+to a range of 60 to 120 degrees.
+
+12
+00:00:53,305 --> 00:00:57,740
+During setup, we configure the pins
+and open the serial connection.
+
+13
+00:00:58,305 --> 00:01:01,917
+We also center the camera
+and initialize the display.
+
+14
+00:01:02,655 --> 00:01:07,634
+For smooth motion, the main loop
+checks the buttons every 20 milliseconds.
+

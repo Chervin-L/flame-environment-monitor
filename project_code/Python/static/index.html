@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flame and Environment Monitor</title>
+  <style>
+    :root { color-scheme: dark; font: 16px system-ui, sans-serif; color: #eaf0f5; background: #101820; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 1120px; margin: auto; padding: clamp(1rem, 3vw, 2rem); }
+    header, .controls { display: flex; align-items: center; justify-content: space-between; gap: .7rem; flex-wrap: wrap; }
+    h1 { font-size: clamp(1.45rem, 3vw, 2rem); margin: .25rem 0 .75rem; }
+    h2 { margin: 0 0 .55rem; font-size: 1.05rem; }
+    p { margin: .5rem 0; }
+    .muted { color: #abbccb; }
+    .bad { color: #ff918b; }
+    .good { color: #81dac6; }
+    .cards, .charts { display: grid; gap: .75rem; margin: .85rem 0; }
+    .cards { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
+    .charts { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+    .panel { background: #182632; border: 1px solid #344753; border-radius: .55rem; padding: .9rem; min-width: 0; }
+    .reading { margin: .35rem 0 0; font-size: 1.35rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+    canvas { display: block; width: 100%; height: 235px; background: #121d27; border-radius: .3rem; }
+    label { display: inline-flex; align-items: center; gap: .35rem; }
+    input, button { font: inherit; padding: .25rem .4rem; }
+    input { width: 4.5rem; }
+    .controls { justify-content: flex-start; }
+    .camera { margin-top: .8rem; }
+    .camera img { display: block; max-width: 100%; max-height: 480px; margin-top: .7rem; }
+    [hidden] { display: none !important; }
+    a { color: #91d7f3; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Flame and Environment Monitor</h1>
+    <p id="connection" class="muted" role="status">Loading…</p>
+  </header>
+
+  <section class="cards" aria-label="Live device status">
+    <div class="panel"><h2>Flame sensor</h2><p id="flame" class="reading">—</p></div>
+    <div class="panel"><h2>Alarm status</h2><p id="alarm" class="reading">—</p><p id="events" class="muted"></p></div>
+    <div class="panel"><h2>Tilt target</h2><p id="tilt" class="reading">—</p></div>
+    <div class="panel"><h2>Pan target</h2><p id="pan" class="reading">—</p></div>
+  </section>
+
+  <div class="controls">
+    <label>History (seconds) <input id="window" type="number" min="5" max="600" value="60"></label>
+    <label>Smoothing (samples) <input id="smooth" type="number" min="1" max="30" value="3"></label>
+    <span class="muted">Dots show individual readings. The line shows the moving average.</span>
+  </div>
+  <section class="charts" aria-label="Temperature and humidity charts">
+    <div class="panel">
+      <h2>Temperature <span id="temperature" class="reading">—</span></h2>
+      <canvas id="temperature-chart" role="img" aria-label="Live temperature chart in degrees Celsius"></canvas>
+      <p id="temperature-stats" class="muted"></p>
+    </div>
+    <div class="panel">
+      <h2>Relative humidity <span id="humidity" class="reading">—</span></h2>
+      <canvas id="humidity-chart" role="img" aria-label="Live relative humidity chart in percent"></canvas>
+      <p id="humidity-stats" class="muted"></p>
+    </div>
+  </section>
+
+  <section class="panel camera">
+    <h2>ESP32-CAM live view</h2>
+    <p id="camera-status" class="muted" role="status">Loading camera settings…</p>
+    <a id="camera-link" target="_blank" rel="noopener" hidden>Open camera directly</a>
+    <button id="camera-retry" type="button" hidden>Reconnect</button>
+    <img id="camera-image" alt="ESP32-CAM live view" hidden>
+  </section>
+</main>
+<script src="/static/dashboard.js" defer></script>
+</body>
+</html>

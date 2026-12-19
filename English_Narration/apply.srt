@@ -1,0 +1,42 @@
+1
+00:00:00,405 --> 00:00:02,925
+Here's how we start the web dashboard.
+
+2
+00:00:04,055 --> 00:00:07,641
+First, we copy the startup commands
+from the project guide.
+
+3
+00:00:09,055 --> 00:00:12,470
+In the Python folder,
+we open a PowerShell terminal.
+
+4
+00:00:13,805 --> 00:00:17,298
+Running the commands lists
+the available serial ports.
+
+5
+00:00:18,005 --> 00:00:21,080
+On this computer, the Uno uses COM5.
+
+6
+00:00:21,755 --> 00:00:24,912
+The next prompt asks
+for the camera's video address.
+
+7
+00:00:26,905 --> 00:00:30,492
+The guide shows the
+full address ending in /stream.
+
+8
+00:00:31,855 --> 00:00:34,176
+Here we entered just the base address.
+
+9
+00:00:34,905 --> 00:00:38,735
+Flask serves the data,
+but the video request fails.
+

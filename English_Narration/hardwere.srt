@@ -1,0 +1,94 @@
+1
+00:00:00,505 --> 00:00:04,742
+This prototype detects flames
+and tracks temperature and humidity.
+
+2
+00:00:05,655 --> 00:00:08,838
+The blue board at the center
+is an Arduino Uno.
+
+3
+00:00:10,305 --> 00:00:13,926
+It reads the sensors and decides
+when to sound the alarm.
+
+4
+00:00:15,055 --> 00:00:19,036
+Even if the camera goes offline,
+the local alarm still works.
+
+5
+00:00:20,355 --> 00:00:23,257
+Three small modules sit
+just above the breadboard.
+
+6
+00:00:25,055 --> 00:00:28,749
+On the left is the flame sensor.
+Beside it is the buzzer.
+
+7
+00:00:30,055 --> 00:00:33,540
+The DHT11 measures
+temperature and humidity.
+
+8
+00:00:34,355 --> 00:00:38,905
+The screen shows both readings
+and adds the word FIRE during an alarm.
+
+9
+00:00:40,055 --> 00:00:43,421
+On the red controller,
+we use the four colored buttons.
+
+10
+00:00:44,655 --> 00:00:48,378
+Press A to tilt the camera down,
+or C to tilt it up.
+
+11
+00:00:48,955 --> 00:00:51,798
+Press B to turn left, or D to turn right.
+
+12
+00:00:52,955 --> 00:00:56,590
+The jumper wires carry
+each button signal back to the Uno.
+
+13
+00:00:58,205 --> 00:01:01,412
+The wire from the flame sensor
+goes to pin A0.
+
+14
+00:01:03,205 --> 00:01:06,629
+A low signal tells the board
+that the sensor has triggered.
+
+15
+00:01:08,355 --> 00:01:12,723
+Five low readings in a row
+switch on the buzzer and the LED.
+
+16
+00:01:14,205 --> 00:01:17,965
+A single high reading
+clears the alarm and resets the count.
+
+17
+00:01:19,405 --> 00:01:23,258
+Two servos on the black mount
+control where the camera points.
+
+18
+00:01:24,705 --> 00:01:29,477
+Each axis starts at 90 degrees
+and can move 30 degrees either way.
+
+19
+00:01:30,255 --> 00:01:34,994
+Video goes over Wi-Fi,
+while sensor data travels over USB.
+
