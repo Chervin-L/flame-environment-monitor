@@ -4,6 +4,8 @@ This project combines Arduino Uno firmware with serial data acquisition, live pl
 
 ![Arduino Uno R3 wiring diagram](wiring/Uno_R3_Wiring.png)
 
+Project page: [https://chervin-l.github.io/flame-environment-monitor/](https://chervin-l.github.io/flame-environment-monitor/)
+
 ## Repository layout
 
 - `project_code/UnoMonitor/UnoMonitor.ino` — Uno telemetry, alarm, and servo firmware
