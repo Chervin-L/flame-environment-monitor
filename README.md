@@ -40,8 +40,7 @@ https://github.com/user-attachments/assets/ef1aa28b-b5c4-4ea0-9625-f1ea45f38750
 
 - `project_code/UnoMonitor/UnoMonitor.ino` — Uno telemetry, alarm, and servo firmware
 - `project_code/Python/` — Flask dashboard, serial reader, and camera relay
-- `media/` — compressed demo videos used on this page
-- `English_Narration/` — English subtitles for the demo videos
+- `media/` — English-subtitled demo videos used on this page
 - `Flame and Environment Monitor - Updated.pptx` — project slides
 
 ## 1. Upload the UNO Telemetry Firmware
