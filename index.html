@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chervin Flame and Environmental Monitor</title>
+  <title>Flame and Environmental Monitor</title>
   <style>
     :root {
       color-scheme: dark;
@@ -26,14 +26,17 @@
     }
     .hero { margin-bottom: 1rem; }
     .grid { display: grid; gap: 1rem; }
-    video {
+    video, .wiring {
       display: block;
       width: 100%;
-      max-height: 540px;
       margin-top: .8rem;
-      background: #0b1218;
       border-radius: .45rem;
     }
+    video {
+      max-height: 540px;
+      background: #0b1218;
+    }
+    .wiring { background: #fff; }
     a { color: #91d7f3; }
     .links { display: flex; flex-wrap: wrap; gap: .8rem 1.2rem; margin-top: .9rem; }
   </style>
@@ -41,8 +44,9 @@
 <body>
 <main>
   <section class="hero">
-    <h1>Chervin Flame and Environmental Monitor</h1>
-    <p class="muted">An Arduino Uno watches a flame sensor, temperature, and humidity, sounds a local alarm, and points an ESP32-CAM with two servos. A Flask dashboard shows live readings, plots, and the camera stream.</p>
+    <h1>Flame and Environmental Monitor</h1>
+    <p class="muted">This project combines Arduino Uno firmware with serial data acquisition, live plots, moving averages, and time-window statistics in a single web dashboard. The Uno handles local alarms and controls two servos. The dashboard first attempts to load video directly from the ESP32-CAM. If that fails, it tries the Flask proxy at `/camera/stream`.</p>
+    <img class="wiring" src="wiring/Uno_R3_Wiring.png" alt="Arduino Uno R3 wiring diagram">
     <div class="links">
       <a href="https://github.com/Chervin-L/flame-environment-monitor">GitHub repository</a>
       <a href="https://github.com/Chervin-L/flame-environment-monitor#readme">Setup guide</a>

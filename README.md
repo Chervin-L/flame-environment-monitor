@@ -1,46 +1,15 @@
-# Chervin Flame and Environmental Monitor
+# Flame and Environmental Monitor
 
-This project combines Arduino Uno firmware with serial data acquisition, live plots, moving averages, and time-window statistics in a single English-language web dashboard. The Uno handles local alarms and controls two servos. The dashboard first attempts to load video directly from the ESP32-CAM. If that fails, it tries the Flask proxy at `/camera/stream`.
+This project combines Arduino Uno firmware with serial data acquisition, live plots, moving averages, and time-window statistics in a single web dashboard. The Uno handles local alarms and controls two servos. The dashboard first attempts to load video directly from the ESP32-CAM. If that fails, it tries the Flask proxy at `/camera/stream`.
 
-**Project introduction page:** [https://chervin-l.github.io/flame-environment-monitor/](https://chervin-l.github.io/flame-environment-monitor/)
-
-## Demo videos
-
-### Hardware overview
-
-The prototype, sensors, alarm outputs, and camera mount.
-
-https://github.com/user-attachments/assets/1bbd8c4b-9247-42dc-b742-514b3d1877cb
-
-### Firmware walkthrough
-
-The Uno Monitor sketch, pin assignments, and alarm logic.
-
-https://github.com/user-attachments/assets/4795d787-06b6-4f82-a9b6-1c679f90d865
-
-### Starting the dashboard
-
-How to start the Flask dashboard and connect the camera stream.
-
-https://github.com/user-attachments/assets/c36074d6-a0df-47f5-82d5-eb19ded0cd09
-
-### Hardware result
-
-Flame detection, the local alarm light, and camera pan/tilt.
-
-https://github.com/user-attachments/assets/97f38c68-38cc-4171-8f24-90405d02ad55
-
-### Web dashboard result
-
-Live flame status, alarm events, servo targets, and climate plots.
-
-https://github.com/user-attachments/assets/2ef86029-af25-49e5-8242-42eb188be20a
+![Arduino Uno R3 wiring diagram](wiring/Uno_R3_Wiring.png)
 
 ## Repository layout
 
 - `project_code/UnoMonitor/UnoMonitor.ino` — Uno telemetry, alarm, and servo firmware
 - `project_code/Python/` — Flask dashboard, serial reader, and camera relay
-- `media/` — English-subtitled demo videos used on this page
+- `media/` — English-subtitled demo videos used on the project page
+- `wiring/Uno_R3_Wiring.png` — Arduino Uno R3 wiring diagram
 - `Flame and Environment Monitor - Updated.pptx` — project slides
 
 ## 1. Upload the UNO Telemetry Firmware
